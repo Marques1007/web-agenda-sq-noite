@@ -1,0 +1,74 @@
+criando um projeto novo angular
+na pasta angular
+* ja tinha o web-cliente
+(bd) git bash here
+ng new web-agenda (enter) para criar um novo proejto
+selecionar tailwind css (mais responsivo, como se fosse para celular)
+do you want to enable server-side.... (n)
+IA
+None
+depois dos creates
+cd web-agenda
+code .
+ng s -o
+y na pergunta a seguir
+ctrl+c no terminal para criar compoentes
+ng g c pages/autenticar --skip-tests (enter)
+ng g c pages/criar-conta --skip-tests
+ng g c pages/dashboard --skip-tests
+mapear rotas/navegações que possam acessar as paginas
+no arquivo app.routes.ts
+apaguei tudo do app.html só deixei a ultima linha das rotas
+
+prompt para pesquisar no chatgpt
+
+Estou desenvolvendo um projeto Angular 21 com Tailwind chamado web-agenda e criei um componente chamado autenticar.
+Preciso que você gere o código HTML deste componente desenhando uma página de login de usuário seguindo as instruções
+- Layout moderno, responsivo e usando o modo dark
+- Formulário para o usuário preencher email e senha
+- Link que direcione o usuário para a página /criar-conta caso ele não tenha uma conta cadastrada
+- card centralizado e matrix de cores preto e tons de azul
+Não implemente nada de typescript, e não crie CSS adicional use apenas o tailwind  
+
+prompt para criar conta no chatgpt
+
+Estou desenvolvendo um projeto Angular 21 com Tailwind chamado web-agenda e criei um componente chamado criar-conta.
+Preciso que você gere o código HTML deste componente desenhando uma página de criação de conta de usuário seguindo as instruções
+- Layout moderno, responsivo e usando o modo dark
+- Formulário para o usuário preencher nome, email, senha e confirmação de senha
+- Link que direcione o usuário para a página /autenticar caso ele já tenha uma conta cadastrada
+- card centralizado e matrix de cores preto e tons de azul e fundo degrade
+Não implemente nada de typescript, e não crie CSS adicional use apenas o tailwind  
+
+prompt do dashboard no chatgpt
+
+Estou desenvolvendo um projeto Angular 21 com Tailwind chamado web-agenda e criei um componente chamado dashboard.
+Preciso que você gere o código HTML deste componente desenhando uma página de dashboard seguindo as instruções
+- Layout moderno, responsivo e usando o modo dark com tons de azul
+- Menu navbar com o nome do usuário autenticado e uma opção de sair do sistema
+- Menu lateral com links para cadastro de tarefas, consulta de tarefas e dashboard
+- Dashboard na parte central da página mostrando:
+	- Quantidade de tarefas concluidas
+	- Quantidade de tarefas em aberto
+	- Quantidade de tarefas canceladas
+	- Gráfico de tarefas por prioridade (donut)
+	- Gráfico de tarefas por categoria
+Não implemente nada de typescript, e não crie CSS adicional use apenas o tailwind  
+
+depois que abriu o projeto no intellig
+vincular o docker 
+terminal
+rodar
+docker-compose up -d
+o pgadmin tem que usar no navegador na porta que está
+no docker-compose
+
+começar a vincular o HTML ao backénd
+
+anetar no aap.config.ts
+habilitar a biblioteca do HTTPCLIENT
+    provideHttpClient()
+
+para importar no nodes. "ctrl+." em cima do campo
+
+
